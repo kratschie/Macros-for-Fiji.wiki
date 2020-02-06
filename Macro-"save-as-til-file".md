@@ -1,8 +1,8 @@
- This macro saves your lif-files as tif files and substitutes ".lif" with "_"
+ This macro converts your lif-files to tif-files by substituting the ".lif"- suffix with a "_" and adding the tif-file suffix "tif". 
 
-**Input:** lif - File
+**Input:** one or more lif-files
 
-**Output:** tif- File
+**Output:** a series of tif-files for each input lif-file
 
 
-Further information are coming up soon!
+
