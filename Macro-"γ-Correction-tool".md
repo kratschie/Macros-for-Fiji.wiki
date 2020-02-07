@@ -1,3 +1,3 @@
-**Input:**
+**Input:** one or more lif-files
 
-**Output:**
+**Output:** multiple tif-files per input-lif-file
