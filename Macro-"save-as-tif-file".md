@@ -4,5 +4,7 @@
 
 **Output:** a series of tif-files for each input lif-file
 
+In- and Output folder can be chosen to be the same.
+
 
 
